@@ -5,6 +5,7 @@
 
 This project transforms coffee shop transaction data into an executive-ready, interactive Excel dashboard equipped with dynamic slicers (**Drink_Name** and **Day_Time**) and multi-dimensional visual breakdowns. Stakeholders can filter performance by beverage type or time of day to uncover high-demand products, peak ordering windows, and revenue seasonality.
 
+## Dashboard Preview
 <img width="1120" height="407" alt="Coffee Shop Dashboard" src="https://github.com/user-attachments/assets/02bf8997-bc6e-4037-9c96-109b579e4fbf" />
 
 ## Key KPIs & Visual Highlights
