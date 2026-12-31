@@ -23,12 +23,6 @@ This project transforms coffee shop transaction data into an executive-ready, in
 * **Microsoft Excel:** Pivot Tables, Pivot Charts, Slicers, KPI Cards, and Custom Formatting.
 * **Data Analysis & Visualization:** Trend analysis, category ranking, time-of-day segmentation, and weekday distribution.
 
----
-
-## Author
-**Ahmed Bayoumy** — Data Analyst | Power BI Developer
-
-[LinkedIn Profile](https://www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio](https://github.com/mr-ahmed-bayoumy)
 
 ## Repository Structure
 
@@ -39,3 +33,14 @@ coffee-shop-sales-excel-dashboard/
 ├── Coffeshop_sales_dashboard.xlsx
 ├── LICENSE
 └── README.md
+```
+
+---
+
+## Author
+**Ahmed Bayoumy** — Data Analyst | Power BI Developer
+[LinkedIn Profile](https://www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio](https://github.com/mr-ahmed-bayoumy)
+
+<div align="center">
+<sub>If you found this project useful, feel free to give it a ⭐!</sub>
+</div>
